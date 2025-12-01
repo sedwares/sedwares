@@ -1,65 +1,58 @@
 # 👋 Hi, I'm Sedar Sahin  
 
 ### Data Engineering & Analytics | AWS | Python | SQL  
+Master’s in Applied Data Analytics @ Boston University (2024–2026)
 
-I’m currently completing my **Master’s in Applied Data Analytics at Boston University (Sept 2024 – May 2026)** while transitioning into Data Engineering and Cloud Computing roles.
-
-I bring 10+ years of experience in operations, logistics, team leadership, and process optimization — combined with hands-on skills in **Python, SQL, AWS, ETL pipelines, and real-time data workflows**.
+I’m transitioning into Data Engineering / Analytics after 10+ years of leadership, operations, and large-scale project execution across the U.S. and Europe. I combine strong business understanding with technical skills in **cloud ETL pipelines, SQL analytics, and event-driven data workflows.**
 
 ---
 
 ## 🚀 Technical Skills
 
 **Languages:** Python, SQL  
-**Data Engineering:** ETL/ELT, batch pipelines, data modeling, streaming, Kafka  
-**Cloud:** AWS S3, Lambda, Glue, Athena, IAM  
-**Tools:** Git, Docker, PostgreSQL, Jupyter, Pandas, PySpark  
-**Concepts:** Automation, data quality, event-driven pipelines, analytics  
+**Data Engineering:** ETL/ELT, Airflow concepts, data modeling, batch & streaming pipelines  
+**Cloud:** AWS S3, Lambda, Glue, Athena  
+**Analytics:** Pandas, visualization, KPI analysis  
+**Tools:** Git, Docker, Jupyter, PostgreSQL, SQLite  
+**Concepts:** Data validation, automation, streaming, workflow orchestration  
 
 ---
 
-## 📂 Featured Projects
+# 📂 Featured Projects
 
 ### 🔹 1. AWS Serverless ETL Pipeline  
-Serverless data workflow using **S3 → Lambda → Glue → Athena**.  
-- JSON validation & processing  
-- Parquet conversion with Glue  
-- Automated table creation with Athena  
-👉 *Repo:* (link here once created)
+Event-driven ETL pipeline using **S3 → Lambda → Glue → Athena** (simulated locally).  
+Includes validation, transformation, and analytics-ready output.  
+👉 Repo: https://github.com/sedwares/aws-serverless-etl-pipeline  
 
 ---
 
 ### 🔹 2. Python ETL Pipeline + SQL Analytics  
-End-to-end ETL workflow using **Python, Pandas, and PostgreSQL**.  
-- Data cleaning, feature engineering, KPIs  
-- Dockerized database environment  
-👉 *Repo:* (link here once created)
+End-to-end ETL workflow using Python & Pandas → SQLite database → SQL analysis.  
+Demonstrates data cleaning, KPI generation, and reproducible pipelines.  
+👉 Repo: https://github.com/sedwares/python-sql-etl-project  
 
 ---
 
-### 🔹 3. Kafka Real-Time Streaming Simulation  
-Simulated event streaming system using Python.  
-- Producer/consumer architecture  
-- Real-time transformations  
-- Database sink  
-👉 *Repo:* (link here once created)
+### 🔹 3. Kafka-Style Real-Time Streaming Simulation  
+Producer/consumer architecture simulating Kafka event streaming in Python.  
+Demonstrates streaming concepts, transformations, and event flow.  
+👉 Repo: https://github.com/sedwares/kafka-streaming-simulation  
 
 ---
 
 ## 🎓 Education  
-- **M.S. Applied Data Analytics – Boston University (2024–2026)**  
-- M.S. Information Systems – Okan University  
-- A.S. Computer Programming – Dokuz Eylul University  
-- B.A. Business Administration – Anadolu University  
+- **M.S. Applied Data Analytics — Boston University (2024–2026)**  
+- M.S. Information Systems — Okan University  
+- A.S. Computer Programming — Dokuz Eylul University  
+- B.A. Business Administration — Anadolu University  
 
 ---
 
 ## 📫 Connect With Me  
-**LinkedIn:** https://www.linkedin.com/in/sedar-sahin/  
+**LinkedIn:** https://www.linkedin.com/in/sedarsahin  
 **Email:** sahinsedar@gmail.com  
 
 ---
 
-### ⭐ I'm currently looking for Data Engineering, Cloud, or Analytics Internships / Apprenticeships / Returnships.
-If you're hiring, feel free to reach out!
-
+### ⭐ Actively seeking **Data Engineering / Cloud / Analytics Internships, Apprenticeships, and Returnships.**
