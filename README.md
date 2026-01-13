@@ -55,4 +55,4 @@ Demonstrates streaming concepts, transformations, and event flow.
 
 ---
 
-### ⭐ Actively seeking **Data Engineering / Cloud / Analytics Internships, Apprenticeships, and Returnships.**
+### ⭐ Actively seeking **Data Engineering / Cloud / Analytics Roles.**
