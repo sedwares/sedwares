@@ -9,12 +9,40 @@ I’m transitioning into Data Engineering / Analytics after 10+ years of leaders
 
 ## 🚀 Technical Skills
 
-**Languages:** Python, SQL  
-**Data Engineering:** ETL/ELT, Airflow concepts, data modeling, batch & streaming pipelines  
-**Cloud:** AWS S3, Lambda, Glue, Athena  
-**Analytics:** Pandas, visualization, KPI analysis  
-**Tools:** Git, Docker, Jupyter, PostgreSQL, SQLite  
-**Concepts:** Data validation, automation, streaming, workflow orchestration  
+**Programming & Querying**  
+- Python (Pandas, PySpark)  
+- SQL  
+
+**Cloud & Platforms**  
+- AWS: S3, Lambda, Glue, Athena  
+- IAM (basics)
+
+**Data Engineering**  
+- ETL / ELT pipelines  
+- Batch data processing  
+- Event-driven architectures  
+- Data modeling fundamentals  
+
+**Streaming**  
+- Kafka concepts (producer/consumer patterns, event streaming)
+
+**Analytics**  
+- Data cleaning & transformation  
+- KPI analysis  
+- Excel (advanced)  
+- Data visualization (basic)
+
+**Tools & Databases**  
+- Git & GitHub  
+- Docker (fundamentals)  
+- PostgreSQL  
+- SQLite  
+- Jupyter Notebooks  
+
+**Concepts**  
+- REST APIs  
+- Data quality & validation  
+- Automation & reproducible workflows
 
 ---
 
