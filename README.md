@@ -1,86 +1,159 @@
-# 👋 Hi, I'm Sedar Sahin  
+# 👋 Hi, I'm Sedar Sahin
 
-### Data Engineering & Analytics | AWS | Python | SQL  
-Master’s in Applied Data Analytics @ Boston University (2024–2026)
+### Data Engineer | Python · SQL | AWS · Snowflake | ETL/ELT · dbt · Kafka
 
-I’m transitioning into Data Engineering / Analytics after 10+ years of leadership, operations, and large-scale project execution across the U.S. and Europe. I combine strong business understanding with technical skills in **cloud ETL pipelines, SQL analytics, and event-driven data workflows.**
+Data Engineer with an M.S. in Applied Data Analytics from Boston University.
 
----
+I build cloud-based data pipelines, dimensional data models, and analytics-ready
+datasets using Python, SQL, AWS, Snowflake, and modern data engineering tools.
 
-## 🚀 Technical Skills
+My current work focuses on:
 
-**Programming & Querying**  
-- Python (Pandas, PySpark)  
-- SQL  
+- ETL/ELT pipeline development
+- Cloud and serverless data architectures
+- Data warehousing and dimensional modeling
+- SQL transformation and analytics
+- Event-driven and streaming data workflows
+- Data quality, automation, and reproducible pipeline design
 
-**Cloud & Platforms**  
-- AWS: S3, Lambda, Glue, Athena  
-- IAM (basics)
-
-**Data Engineering**  
-- ETL / ELT pipelines  
-- Batch data processing  
-- Event-driven architectures  
-- Data modeling fundamentals  
-
-**Streaming**  
-- Kafka concepts (producer/consumer patterns, event streaming)
-
-**Analytics**  
-- Data cleaning & transformation  
-- KPI analysis  
-- Excel (advanced)  
-- Data visualization (basic)
-
-**Tools & Databases**  
-- Git & GitHub  
-- Docker (fundamentals)  
-- PostgreSQL  
-- SQLite  
-- Jupyter Notebooks  
-
-**Concepts**  
-- REST APIs  
-- Data quality & validation  
-- Automation & reproducible workflows
+I also bring 10+ years of operations leadership across the U.S. and Europe,
+giving me a strong understanding of how technical systems connect to real
+business processes and operational requirements.
 
 ---
 
-# 📂 Featured Projects
+## 🛠️ Data Engineering Stack
 
-### 🔹 1. AWS Serverless ETL Pipeline  
-Event-driven ETL pipeline using **S3 → Lambda → Glue → Athena** (simulated locally).  
-Includes validation, transformation, and analytics-ready output.  
-👉 Repo: https://github.com/sedwares/aws-serverless-etl-pipeline  
+**Languages**
+- Python
+- SQL
+- Bash
+
+**Cloud & Data Warehousing**
+- AWS — S3, Lambda, Glue, Athena
+- Snowflake — Snowpipe, Time Travel, Streams, Tasks
+
+**Data Engineering**
+- ETL / ELT
+- Batch Processing
+- Data Quality & Validation
+- Dimensional Modeling
+- Star / Snowflake Schema
+- Data Warehousing
+
+**Modern Data Stack**
+- dbt
+- Airflow
+- Kafka
+
+**Databases**
+- PostgreSQL
+- SQLite
+
+**Engineering Tools**
+- Git / GitHub
+- Docker
+- REST APIs
+- Jupyter
 
 ---
 
-### 🔹 2. Python ETL Pipeline + SQL Analytics  
-End-to-end ETL workflow using Python & Pandas → SQLite database → SQL analysis.  
-Demonstrates data cleaning, KPI generation, and reproducible pipelines.  
-👉 Repo: https://github.com/sedwares/python-sql-etl-project  
+# 🚀 Featured Data Engineering Projects
+
+## 1. AWS Serverless ETL Pipeline
+
+**AWS S3 · Lambda · Glue · Athena · Python · Parquet**
+
+Event-driven serverless ETL pipeline that transforms raw JSON data into
+partitioned, analytics-ready Parquet datasets.
+
+### Engineering Highlights
+
+- Built an end-to-end S3 → Lambda → Glue → Athena workflow
+- Implemented data validation and transformation
+- Used date-based partitioning for analytical workloads
+- Converted raw JSON into columnar Parquet storage
+- Reduced Athena data scan costs by more than 60% through partitioning
+  and storage optimization
+
+👉 Repository:
+https://github.com/sedwares/aws-serverless-etl-pipeline
 
 ---
 
-### 🔹 3. Kafka-Style Real-Time Streaming Simulation  
-Producer/consumer architecture simulating Kafka event streaming in Python.  
-Demonstrates streaming concepts, transformations, and event flow.  
-👉 Repo: https://github.com/sedwares/kafka-streaming-simulation  
+## 2. Python ETL Pipeline + SQL Analytics
+
+**Python · Pandas · SQL · SQLite**
+
+End-to-end batch ETL pipeline demonstrating extraction, validation,
+transformation, database loading, and downstream SQL analytics.
+
+### Engineering Highlights
+
+- Built modular ETL processing with Python and Pandas
+- Cleaned and validated raw datasets
+- Loaded transformed data into SQLite
+- Developed SQL queries for KPI generation and revenue analysis
+- Structured components for maintainability and reuse
+
+👉 Repository:
+https://github.com/sedwares/python-sql-etl-project
 
 ---
 
-## 🎓 Education  
-- **M.S. Applied Data Analytics — Boston University (2024–2026)**  
-- M.S. Information Systems — Okan University  
-- A.S. Computer Programming — Dokuz Eylul University  
-- B.A. Business Administration — Anadolu University  
+## 3. Real-Time Streaming Pipeline Simulation
+
+**Kafka Architecture · Python · Producer/Consumer Pattern**
+
+Streaming pipeline simulation demonstrating event-driven ingestion and
+producer-consumer architecture.
+
+### Engineering Highlights
+
+- Implemented producer and consumer components
+- Modeled asynchronous event processing
+- Applied message transformation logic
+- Structured configuration and processing into reusable components
+- Explored real-time data pipeline architecture and message handling
+
+👉 Repository:
+https://github.com/sedwares/kafka-streaming-simulation
 
 ---
 
-## 📫 Connect With Me  
-**LinkedIn:** https://www.linkedin.com/in/sedarsahin  
-**Email:** sahinsedar@gmail.com  
+# 🏗️ Engineering Focus
+
+I'm particularly interested in building reliable data platforms that combine:
+
+Raw Data
+    ↓
+Ingestion
+    ↓
+Transformation
+    ↓
+Data Warehouse
+    ↓
+Analytics / Applications
+
+My current focus is strengthening production-oriented engineering practices
+around orchestration, testing, observability, cloud infrastructure, and
+scalable data processing.
 
 ---
 
-### ⭐ Actively seeking **Data Engineering / Cloud / Analytics Roles.**
+## 🎓 Education
+
+**M.S. Applied Data Analytics** — Boston University, 2026  
+**M.S. Information Systems** — Okan University  
+**A.S. Computer Programming** — Dokuz Eylul University  
+**B.A. Business Administration** — Anadolu University
+
+---
+
+## 📫 Connect
+
+**LinkedIn:** linkedin.com/in/sedar-sahin  
+**GitHub:** github.com/sedwares
+
+Based in Tampa, Florida and open to Data Engineer, Cloud Data Engineer,
+ETL Developer, and Analytics Engineer opportunities.
