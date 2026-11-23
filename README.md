@@ -1,159 +1,79 @@
-# 👋 Hi, I'm Sedar Sahin
+# Hi, I'm Sedar Sahin 👋
 
-### Data Engineer | Python · SQL | AWS · Snowflake | ETL/ELT · dbt · Kafka
+**Data Engineer | Python · SQL · AWS · Snowflake · Databricks · Kafka**
 
-Data Engineer with an M.S. in Applied Data Analytics from Boston University.
+I'm a Data Engineering practitioner with an **M.S. in Applied Data Analytics from Boston University (2026)**. Through academic and independent projects, I build batch and streaming pipelines, dimensional data warehouses, and analytics-ready datasets, with an emphasis on validation, testing, and maintainable design.
 
-I build cloud-based data pipelines, dimensional data models, and analytics-ready
-datasets using Python, SQL, AWS, Snowflake, and modern data engineering tools.
+I also bring **10+ years of operations leadership**, which helps me connect technical solutions to real operational needs. I'm currently deepening my expertise in production Data Engineering, cloud infrastructure, and data platform reliability; longer term, I'm interested in Forward Deployed Engineering and applied AI systems.
 
-My current work focuses on:
+## 🛠 Technical toolkit
 
-- ETL/ELT pipeline development
-- Cloud and serverless data architectures
-- Data warehousing and dimensional modeling
-- SQL transformation and analytics
-- Event-driven and streaming data workflows
-- Data quality, automation, and reproducible pipeline design
+| Area | Tools and concepts |
+| --- | --- |
+| Languages | Python, SQL, Bash, Pandas, PySpark |
+| Cloud & warehouses | AWS S3, Lambda, Glue, Athena; Snowflake; Databricks |
+| Databases & modeling | PostgreSQL, dimensional modeling, star schemas, SCD Type 2 |
+| Pipelines & streaming | ETL/ELT, batch processing, Apache Kafka, Parquet |
+| Quality & delivery | Pydantic, pytest, Docker, Git, GitHub Actions, AWS SAM |
 
-I also bring 10+ years of operations leadership across the U.S. and Europe,
-giving me a strong understanding of how technical systems connect to real
-business processes and operational requirements.
+## 🚀 Featured Data Engineering projects
 
----
+### [AWS Serverless ETL Pipeline](https://github.com/sedwares/aws-serverless-etl-pipeline)
+**AWS S3 · Lambda · Glue · PySpark · Athena · Python**
 
-## 🛠️ Data Engineering Stack
+Event-driven data pipeline that validates incoming records, quarantines malformed data, and transforms source files into partitioned Parquet datasets for analytics.
 
-**Languages**
-- Python
-- SQL
-- Bash
+- Implemented schema validation and quarantine handling using Pydantic.
+- Built Glue/PySpark transformations and Athena-ready data organization.
+- Added AWS SAM infrastructure, automated CI checks, and **39 pytest tests**.
 
-**Cloud & Data Warehousing**
-- AWS — S3, Lambda, Glue, Athena
-- Snowflake — Snowpipe, Time Travel, Streams, Tasks
+### [Boston Crime & 311 Data Warehouse](https://github.com/sedwares/cs689-etl-boston-311-crime)
+**Databricks · PySpark · Dimensional Modeling · SCD Type 2 · Tableau**  
+*Boston University academic project*
 
-**Data Engineering**
-- ETL / ELT
-- Batch Processing
-- Data Quality & Validation
-- Dimensional Modeling
-- Star / Snowflake Schema
-- Data Warehousing
+Designed a dimensional warehouse combining Boston crime and 311 service-request datasets for integrated analysis.
 
-**Modern Data Stack**
-- dbt
-- Airflow
-- Kafka
+- Modeled fact tables and shared dimensions for cross-dataset reporting.
+- Applied data cleaning, geographic standardization, and SCD Type 2 history tracking.
+- Developed analytical queries and visualizations to explore operational patterns.
 
-**Databases**
-- PostgreSQL
-- SQLite
+### [Snowflake Data Engineering](https://github.com/sedwares/cs779-snowflake-data-engineering)
+**Snowflake SQL · VARIANT · Time Travel · Data Lineage**  
+*Boston University academic project*
 
-**Engineering Tools**
-- Git / GitHub
-- Docker
-- REST APIs
-- Jupyter
+Developed SQL-based ingestion and transformation workflows and explored operational metadata for data pipeline monitoring.
 
----
+- Built Bronze/Silver/Gold-style transformations of semi-structured event data.
+- Designed a **17-table operations metadata schema** and recursive lineage queries.
+- Explored data-quality, failure, SLA, historical-query, and clustering analysis.
 
-# 🚀 Featured Data Engineering Projects
+### [Kafka Streaming Data Pipeline](https://github.com/sedwares/kafka-streaming-data-pipeline)
+**Apache Kafka · Python · PostgreSQL · Docker · Pydantic**
 
-## 1. AWS Serverless ETL Pipeline
+Built a containerized streaming sales-event pipeline with validation, failure handling, and database persistence.
 
-**AWS S3 · Lambda · Glue · Athena · Python · Parquet**
+- Implemented Kafka producer/consumer processing with schema validation.
+- Routed invalid messages to a dead-letter topic and used manual offset commits.
+- Added idempotent PostgreSQL writes and automated tests.
 
-Event-driven serverless ETL pipeline that transforms raw JSON data into
-partitioned, analytics-ready Parquet datasets.
+## 🧭 What I'm working on
 
-### Engineering Highlights
-
-- Built an end-to-end S3 → Lambda → Glue → Athena workflow
-- Implemented data validation and transformation
-- Used date-based partitioning for analytical workloads
-- Converted raw JSON into columnar Parquet storage
-- Reduced Athena data scan costs by more than 60% through partitioning
-  and storage optimization
-
-👉 Repository:
-https://github.com/sedwares/aws-serverless-etl-pipeline
-
----
-
-## 2. Python ETL Pipeline + SQL Analytics
-
-**Python · Pandas · SQL · SQLite**
-
-End-to-end batch ETL pipeline demonstrating extraction, validation,
-transformation, database loading, and downstream SQL analytics.
-
-### Engineering Highlights
-
-- Built modular ETL processing with Python and Pandas
-- Cleaned and validated raw datasets
-- Loaded transformed data into SQLite
-- Developed SQL queries for KPI generation and revenue analysis
-- Structured components for maintainability and reuse
-
-👉 Repository:
-https://github.com/sedwares/python-sql-etl-project
-
----
-
-## 3. Real-Time Streaming Pipeline Simulation
-
-**Kafka Architecture · Python · Producer/Consumer Pattern**
-
-Streaming pipeline simulation demonstrating event-driven ingestion and
-producer-consumer architecture.
-
-### Engineering Highlights
-
-- Implemented producer and consumer components
-- Modeled asynchronous event processing
-- Applied message transformation logic
-- Structured configuration and processing into reusable components
-- Explored real-time data pipeline architecture and message handling
-
-👉 Repository:
-https://github.com/sedwares/kafka-streaming-simulation
-
----
-
-# 🏗️ Engineering Focus
-
-I'm particularly interested in building reliable data platforms that combine:
-
-Raw Data
-    ↓
-Ingestion
-    ↓
-Transformation
-    ↓
-Data Warehouse
-    ↓
-Analytics / Applications
-
-My current focus is strengthening production-oriented engineering practices
-around orchestration, testing, observability, cloud infrastructure, and
-scalable data processing.
-
----
+- Advanced SQL and PostgreSQL performance tuning
+- Data orchestration, incremental transformation, and Spark optimization
+- Cloud infrastructure, observability, and production reliability
+- Applying Data Engineering foundations to practical AI-powered applications
 
 ## 🎓 Education
 
-**M.S. Applied Data Analytics** — Boston University, 2026  
-**M.S. Information Systems** — Okan University  
-**A.S. Computer Programming** — Dokuz Eylul University  
-**B.A. Business Administration** — Anadolu University
-
----
+- **M.S., Applied Data Analytics** — Boston University, 2026
+- **M.S., Information Systems** — Okan University
+- **A.S., Computer Programming** — Dokuz Eylul University
+- **B.A., Business Administration** — Anadolu University
 
 ## 📫 Connect
 
-**LinkedIn:** linkedin.com/in/sedar-sahin  
-**GitHub:** github.com/sedwares
+- **LinkedIn:** [linkedin.com/in/sedar-sahin](https://www.linkedin.com/in/sedar-sahin/)
+- **GitHub:** [github.com/sedwares](https://github.com/sedwares)
+- **Location:** Tampa Bay, Florida
 
-Based in Tampa, Florida and open to Data Engineer, Cloud Data Engineer,
-ETL Developer, and Analytics Engineer opportunities.
+Open to **Data Engineer, ETL Developer, Data Integration Developer, and Cloud Data Engineer** opportunities.
